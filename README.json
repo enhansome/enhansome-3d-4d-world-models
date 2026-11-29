@@ -58,7 +58,7 @@
                 "open_issues": 75,
                 "owner": "Vchitect",
                 "repo": "VBench",
-                "stars": 1860,
+                "stars": 1861,
                 "topics": [
                   "aigc",
                   "benchmark",
@@ -435,7 +435,7 @@
                 "open_issues": 52,
                 "owner": "autonomousvision",
                 "repo": "navsim",
-                "stars": 1148,
+                "stars": 1149,
                 "topics": [
                   "autonomous-driving",
                   "planning",
@@ -816,7 +816,7 @@
                 "open_issues": 24,
                 "owner": "nvidia-cosmos",
                 "repo": "cosmos-transfer1",
-                "stars": 829,
+                "stars": 828,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -1048,7 +1048,7 @@
                 "open_issues": 6,
                 "owner": "YvanYin",
                 "repo": "DrivingWorld",
-                "stars": 246,
+                "stars": 247,
                 "topics": [
                   "autonomous-driving",
                   "driving-world-model",
@@ -1268,7 +1268,7 @@
                 "open_issues": 1,
                 "owner": "Sta8is",
                 "repo": "DINO-Foresight",
-                "stars": 182,
+                "stars": 183,
                 "topics": [
                   "autonomous-driving",
                   "future-prediction",
@@ -1293,7 +1293,7 @@
                 "open_issues": 2,
                 "owner": "gboduljak",
                 "repo": "vfmf",
-                "stars": 60,
+                "stars": 61,
                 "topics": []
               },
               "first_seen": "2026-10-27T10:58:50.302Z"
@@ -1377,7 +1377,7 @@
                 "open_issues": 0,
                 "owner": "Sta8is",
                 "repo": "Latent-Foresight",
-                "stars": 25,
+                "stars": 26,
                 "topics": [
                   "autonomous-driving",
                   "future-prediction",
@@ -1810,7 +1810,7 @@
                 "open_issues": 2,
                 "owner": "RobbinW",
                 "repo": "EVA",
-                "stars": 65,
+                "stars": 66,
                 "topics": [
                   "embodied-ai",
                   "video-generation",
@@ -1859,7 +1859,7 @@
                     "open_issues": 1,
                     "owner": "cvlab-kaist",
                     "repo": "FL4N",
-                    "stars": 43,
+                    "stars": 45,
                     "topics": []
                   },
                   "first_seen": "2026-10-28T11:38:28.590Z"
@@ -1880,7 +1880,7 @@
                     "open_issues": 2,
                     "owner": "ranrhuang",
                     "repo": "PixGR",
-                    "stars": 20,
+                    "stars": 21,
                     "topics": []
                   },
                   "first_seen": "2026-10-26T11:32:10.489Z"
@@ -2027,7 +2027,7 @@
                     "open_issues": 722,
                     "owner": "graphdeco-inria",
                     "repo": "gaussian-splatting",
-                    "stars": 24578,
+                    "stars": 24584,
                     "topics": [
                       "computer-graphics",
                       "computer-vision",
@@ -2242,7 +2242,7 @@
                     "open_issues": 1,
                     "owner": "EnVision-Research",
                     "repo": "DriveRecon",
-                    "stars": 196,
+                    "stars": 197,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:42:23.130Z"
@@ -2326,7 +2326,7 @@
                     "open_issues": 13,
                     "owner": "carlinds",
                     "repo": "splatad",
-                    "stars": 438,
+                    "stars": 439,
                     "topics": [
                       "3d-reconstruction",
                       "autonomous-driving",
@@ -2566,7 +2566,7 @@
                     "open_issues": 52,
                     "owner": "autonomousvision",
                     "repo": "navsim",
-                    "stars": 1148,
+                    "stars": 1149,
                     "topics": [
                       "autonomous-driving",
                       "planning",
@@ -2906,7 +2906,7 @@
                 "open_issues": 2,
                 "owner": "Huster-YZY",
                 "repo": "GenieDrive",
-                "stars": 121,
+                "stars": 122,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -2934,7 +2934,7 @@
                 "open_issues": 0,
                 "owner": "lzzzzzm",
                 "repo": "LO-World",
-                "stars": 6,
+                "stars": 7,
                 "topics": []
               },
               "first_seen": "2026-11-14T12:29:50.698Z"
@@ -3262,7 +3262,7 @@
                 "open_issues": 2,
                 "owner": "lzzzzzm",
                 "repo": "II-World",
-                "stars": 190,
+                "stars": 191,
                 "topics": [
                   "autonomous-driving",
                   "occupancy",
@@ -3333,7 +3333,7 @@
                 "open_issues": 2,
                 "owner": "Huster-YZY",
                 "repo": "GenieDrive",
-                "stars": 121,
+                "stars": 122,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -4571,7 +4571,7 @@
                 "open_issues": 2,
                 "owner": "Huster-YZY",
                 "repo": "GenieDrive",
-                "stars": 121,
+                "stars": 122,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -4880,7 +4880,7 @@
                 "open_issues": 0,
                 "owner": "yunncheng",
                 "repo": "GameWAM",
-                "stars": 133,
+                "stars": 134,
                 "topics": []
               },
               "first_seen": "2026-10-27T10:58:50.302Z"
@@ -5038,7 +5038,7 @@
                 "open_issues": 36,
                 "owner": "Tencent-Hunyuan",
                 "repo": "HunyuanWorld-1.0",
-                "stars": 2998,
+                "stars": 2999,
                 "topics": [
                   "3d",
                   "3d-generation",
@@ -5266,7 +5266,7 @@
                 "open_issues": 1,
                 "owner": "1999kevin",
                 "repo": "awesome_medical_world_models",
-                "stars": 70,
+                "stars": 71,
                 "topics": []
               },
               "first_seen": "2026-10-25T10:08:19.944Z"
@@ -5350,7 +5350,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:30:34.200Z",
+    "last_updated": "2026-11-29T14:32:49.641Z",
     "original_repository_info": {
       "archived": false,
       "description": "[TPAMI 2026] 3D and 4D World Modeling: A Survey",
