@@ -58,7 +58,7 @@
                 "open_issues": 75,
                 "owner": "Vchitect",
                 "repo": "VBench",
-                "stars": 1863,
+                "stars": 1865,
                 "topics": [
                   "aigc",
                   "benchmark",
@@ -201,7 +201,7 @@
                 "open_issues": 0,
                 "owner": "fengyi233",
                 "repo": "PanoBench",
-                "stars": 14,
+                "stars": 15,
                 "topics": []
               },
               "first_seen": "2026-10-21T10:34:46.955Z"
@@ -494,7 +494,7 @@
                 "open_issues": 9,
                 "owner": "cure-lab",
                 "repo": "MagicDrive",
-                "stars": 1167,
+                "stars": 1168,
                 "topics": [
                   "autonomous-vehicles",
                   "deep-learning",
@@ -861,8 +861,8 @@
                 "id": 1392572462,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T15:33:02Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T14:26:31Z",
+                "open_issues": 6,
                 "owner": "yousiki",
                 "repo": "pawa-pipeline",
                 "stars": 4,
@@ -895,7 +895,7 @@
                 "open_issues": 1,
                 "owner": "Jai2500",
                 "repo": "depthworld",
-                "stars": 5,
+                "stars": 6,
                 "topics": []
               },
               "first_seen": "2026-10-11T11:35:54.572Z"
@@ -1124,7 +1124,7 @@
                 "open_issues": 8,
                 "owner": "Kevin-thu",
                 "repo": "Epona",
-                "stars": 396,
+                "stars": 397,
                 "topics": [
                   "autonomous-driving",
                   "diffusion-models",
@@ -1353,10 +1353,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-09T17:12:30Z",
-                "open_issues": 9,
+                "open_issues": 10,
                 "owner": "facebookresearch",
                 "repo": "Flow-World-Models",
-                "stars": 97,
+                "stars": 98,
                 "topics": []
               },
               "first_seen": "2026-10-27T10:58:50.302Z"
@@ -1496,7 +1496,7 @@
                 "open_issues": 4,
                 "owner": "TencentARC",
                 "repo": "WorldCrafter",
-                "stars": 565,
+                "stars": 568,
                 "topics": [
                   "video-generation",
                   "world-models"
@@ -1697,7 +1697,7 @@
                 "open_issues": 11,
                 "owner": "royalmelon0505",
                 "repo": "dist4d",
-                "stars": 207,
+                "stars": 208,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -1785,7 +1785,7 @@
                 "open_issues": 29,
                 "owner": "nv-tlabs",
                 "repo": "Cosmos-Drive-Dreams",
-                "stars": 564,
+                "stars": 565,
                 "topics": [
                   "autonomous-driving",
                   "generation",
@@ -1922,7 +1922,7 @@
                     "open_issues": 1,
                     "owner": "zttt04",
                     "repo": "Drive2Gauss_",
-                    "stars": 7,
+                    "stars": 8,
                     "topics": []
                   },
                   "first_seen": "2026-10-21T10:34:46.955Z"
@@ -2027,7 +2027,7 @@
                     "open_issues": 722,
                     "owner": "graphdeco-inria",
                     "repo": "gaussian-splatting",
-                    "stars": 24590,
+                    "stars": 24602,
                     "topics": [
                       "computer-graphics",
                       "computer-vision",
@@ -2168,7 +2168,7 @@
                     "open_issues": 35,
                     "owner": "nnanhuang",
                     "repo": "S3Gaussian",
-                    "stars": 552,
+                    "stars": 553,
                     "topics": [
                       "3d",
                       "3dgs",
@@ -2260,7 +2260,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2025-08-27T08:42:40Z",
-                    "open_issues": 57,
+                    "open_issues": 58,
                     "owner": "ziyc",
                     "repo": "drivestudio",
                     "stars": 1301,
@@ -2419,7 +2419,7 @@
                     "open_issues": 11,
                     "owner": "royalmelon0505",
                     "repo": "dist4d",
-                    "stars": 207,
+                    "stars": 208,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:42:23.130Z"
@@ -4715,11 +4715,11 @@
                 "id": 1409774519,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-10-16T07:55:33Z",
+                "last_commit": "2026-12-01T12:37:57Z",
                 "open_issues": 2,
                 "owner": "DexForce",
                 "repo": "UNITAS",
-                "stars": 118,
+                "stars": 119,
                 "topics": [
                   "robot-learning",
                   "robot-manipulation",
@@ -4747,7 +4747,7 @@
                 "open_issues": 16,
                 "owner": "vlmaps",
                 "repo": "vlmaps",
-                "stars": 738,
+                "stars": 739,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -4901,7 +4901,7 @@
                 "open_issues": 48,
                 "owner": "allenai",
                 "repo": "procthor",
-                "stars": 489,
+                "stars": 488,
                 "topics": [
                   "ai2-thor",
                   "computer-vision",
@@ -4928,7 +4928,7 @@
                 "open_issues": 1,
                 "owner": "ZJU4EmbodiedAI",
                 "repo": "WorldGPT",
-                "stars": 123,
+                "stars": 124,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -5038,7 +5038,7 @@
                 "open_issues": 36,
                 "owner": "Tencent-Hunyuan",
                 "repo": "HunyuanWorld-1.0",
-                "stars": 3001,
+                "stars": 3003,
                 "topics": [
                   "3d",
                   "3d-generation",
@@ -5266,7 +5266,7 @@
                 "open_issues": 1,
                 "owner": "1999kevin",
                 "repo": "awesome_medical_world_models",
-                "stars": 72,
+                "stars": 73,
                 "topics": []
               },
               "first_seen": "2026-10-25T10:08:19.944Z"
@@ -5350,7 +5350,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T17:26:08.505Z",
+    "last_updated": "2026-12-02T00:21:06.754Z",
     "original_repository_info": {
       "archived": false,
       "description": "[TPAMI 2026] 3D and 4D World Modeling: A Survey",
@@ -5362,7 +5362,7 @@
       "open_issues": 1,
       "owner": "worldbench",
       "repo": "awesome-3d-4d-world-models",
-      "stars": 1032,
+      "stars": 1033,
       "topics": [
         "3d",
         "3d-generation",
