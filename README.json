@@ -21,7 +21,7 @@
                 "open_issues": 8,
                 "owner": "worldbench",
                 "repo": "WorldLens",
-                "stars": 261,
+                "stars": 262,
                 "topics": [
                   "3d",
                   "4d",
@@ -370,7 +370,7 @@
                 "open_issues": 14,
                 "owner": "OpenDriveLab",
                 "repo": "DriveAGI",
-                "stars": 812,
+                "stars": 813,
                 "topics": [
                   "autonomous-driving",
                   "embodied-ai",
@@ -432,10 +432,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-10-27T21:19:43Z",
-                "open_issues": 54,
+                "open_issues": 55,
                 "owner": "autonomousvision",
                 "repo": "navsim",
-                "stars": 1176,
+                "stars": 1178,
                 "topics": [
                   "autonomous-driving",
                   "planning",
@@ -473,7 +473,7 @@
                 "open_issues": 4,
                 "owner": "alexanderswerdlow",
                 "repo": "BEVGen",
-                "stars": 83,
+                "stars": 82,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -678,7 +678,7 @@
                 "open_issues": 39,
                 "owner": "SenseTime-FVG",
                 "repo": "OpenDWM",
-                "stars": 431,
+                "stars": 432,
                 "topics": [
                   "autonomous-driving",
                   "diffusion-models",
@@ -861,7 +861,7 @@
                 "id": 1392572462,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-29T10:04:42Z",
+                "last_commit": "2027-01-01T03:57:22Z",
                 "open_issues": 3,
                 "owner": "yousiki",
                 "repo": "pawa-pipeline",
@@ -1032,7 +1032,7 @@
                 "open_issues": 14,
                 "owner": "OpenDriveLab",
                 "repo": "DriveAGI",
-                "stars": 812,
+                "stars": 813,
                 "topics": [
                   "autonomous-driving",
                   "embodied-ai",
@@ -1138,7 +1138,7 @@
                 "open_issues": 39,
                 "owner": "SenseTime-FVG",
                 "repo": "OpenDWM",
-                "stars": 431,
+                "stars": 432,
                 "topics": [
                   "autonomous-driving",
                   "diffusion-models",
@@ -1327,9 +1327,9 @@
                 "description": "Dense Forecasting by Forecasting Vision Foundation Model Features",
                 "homepage": null,
                 "id": 1114623434,
-                "language": "Jupyter Notebook",
-                "license": null,
-                "last_commit": "2026-07-25T17:48:55Z",
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-12-30T22:08:36Z",
                 "open_issues": 0,
                 "owner": "gboduljak",
                 "repo": "vfmf",
@@ -1396,7 +1396,7 @@
                 "open_issues": 10,
                 "owner": "facebookresearch",
                 "repo": "Flow-World-Models",
-                "stars": 98,
+                "stars": 99,
                 "topics": []
               },
               "first_seen": "2026-10-27T10:58:50.302Z"
@@ -1434,6 +1434,40 @@
         },
         {
           "children": [
+            {
+              "node_type": "item",
+              "title": "nostos",
+              "description": "Nostos: Towards Place Permanence in Interactive World Generation arXiv 2026 ProjectReader weights · Nostos-Bench · Nostos-Data",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Interactive AI world model with persistent 3D scene memory — explore, leave, and return to a consistent world while actors keep moving (Open Weights + Windows 11 single-GPU playable app)",
+                "homepage": "https://bincver.github.io/nostos",
+                "id": 1483387410,
+                "language": null,
+                "license": null,
+                "last_commit": "2026-12-26T17:56:11Z",
+                "open_issues": 3,
+                "owner": "BinCVER",
+                "repo": "nostos",
+                "stars": 233,
+                "topics": [
+                  "3d-vision",
+                  "computer-vision",
+                  "diffusion-models",
+                  "game-engine",
+                  "generative-ai",
+                  "huggingface",
+                  "interactive-video",
+                  "pytorch",
+                  "video-generation",
+                  "windows-11",
+                  "world-model",
+                  "world-models"
+                ]
+              },
+              "first_seen": "2027-01-01T13:59:13.627Z"
+            },
             {
               "node_type": "item",
               "title": "StateWorldModel",
@@ -2067,7 +2101,7 @@
                     "open_issues": 722,
                     "owner": "graphdeco-inria",
                     "repo": "gaussian-splatting",
-                    "stars": 24851,
+                    "stars": 24862,
                     "topics": [
                       "computer-graphics",
                       "computer-vision",
@@ -2303,7 +2337,7 @@
                     "open_issues": 61,
                     "owner": "ziyc",
                     "repo": "drivestudio",
-                    "stars": 1321,
+                    "stars": 1322,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:42:23.130Z"
@@ -2366,7 +2400,7 @@
                     "open_issues": 13,
                     "owner": "carlinds",
                     "repo": "splatad",
-                    "stars": 448,
+                    "stars": 447,
                     "topics": [
                       "3d-reconstruction",
                       "autonomous-driving",
@@ -2603,10 +2637,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2025-10-27T21:19:43Z",
-                    "open_issues": 54,
+                    "open_issues": 55,
                     "owner": "autonomousvision",
                     "repo": "navsim",
-                    "stars": 1176,
+                    "stars": 1178,
                     "topics": [
                       "autonomous-driving",
                       "planning",
@@ -2659,7 +2693,7 @@
                     "open_issues": 1,
                     "owner": "ZheningHuang",
                     "repo": "SpaceTimePilot",
-                    "stars": 130,
+                    "stars": 131,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T17:42:23.130Z"
@@ -3170,7 +3204,7 @@
                 "open_issues": 6,
                 "owner": "zuosc19",
                 "repo": "GaussianWorld",
-                "stars": 187,
+                "stars": 188,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -3323,11 +3357,11 @@
                 "id": 1025363637,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-27T10:25:39Z",
+                "last_commit": "2026-12-30T05:18:48Z",
                 "open_issues": 5,
                 "owner": "Ma-Zhuang",
                 "repo": "OmniNWM",
-                "stars": 384,
+                "stars": 385,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -3768,7 +3802,7 @@
                 "open_issues": 17,
                 "owner": "hancyran",
                 "repo": "LiDAR-Diffusion",
-                "stars": 291,
+                "stars": 292,
                 "topics": [
                   "controllable-generation",
                   "diffusion-models",
@@ -4163,7 +4197,7 @@
                 "open_issues": 39,
                 "owner": "SenseTime-FVG",
                 "repo": "OpenDWM",
-                "stars": 431,
+                "stars": 432,
                 "topics": [
                   "autonomous-driving",
                   "diffusion-models",
@@ -4352,7 +4386,7 @@
                 "open_issues": 39,
                 "owner": "SenseTime-FVG",
                 "repo": "OpenDWM",
-                "stars": 431,
+                "stars": 432,
                 "topics": [
                   "autonomous-driving",
                   "diffusion-models",
@@ -4713,11 +4747,11 @@
                 "id": 1429180329,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-18T20:28:21Z",
+                "last_commit": "2027-01-01T02:21:58Z",
                 "open_issues": 0,
                 "owner": "physical-world",
                 "repo": "physical-world-release",
-                "stars": 24,
+                "stars": 25,
                 "topics": []
               },
               "first_seen": "2026-10-26T11:32:10.489Z"
@@ -4805,7 +4839,7 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2024-10-07T19:03:58Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "robotics-survey",
                 "repo": "Awesome-Robotics-Foundation-Models",
                 "stars": 1431,
@@ -5036,7 +5070,7 @@
                 "open_issues": 10,
                 "owner": "ML-GSAI",
                 "repo": "FlexWorld",
-                "stars": 137,
+                "stars": 136,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -5057,7 +5091,7 @@
                 "open_issues": 19,
                 "owner": "Tencent-Hunyuan",
                 "repo": "Hunyuan-GameCraft-1.0",
-                "stars": 774,
+                "stars": 775,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -5075,10 +5109,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-04-15T17:27:25Z",
-                "open_issues": 36,
+                "open_issues": 34,
                 "owner": "Tencent-Hunyuan",
                 "repo": "HunyuanWorld-1.0",
-                "stars": 3079,
+                "stars": 3090,
                 "topics": [
                   "3d",
                   "3d-generation",
@@ -5292,6 +5326,27 @@
           "children": [
             {
               "node_type": "item",
+              "title": "psi-0.6",
+              "description": "$Ψ$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model arXiv 2026",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Paper: \"Ψ-0.6: Adaptive Streams of Thought in a Unified Vision- Language World Model\"",
+                "homepage": null,
+                "id": 1433756560,
+                "language": null,
+                "license": "MIT",
+                "last_commit": "2026-10-26T18:29:26Z",
+                "open_issues": 0,
+                "owner": "neuroailab",
+                "repo": "psi-0.6",
+                "stars": 28,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T13:59:13.627Z"
+            },
+            {
+              "node_type": "item",
               "title": "awesome_medical_world_models",
               "description": "Medical world models: representing medical states, modelling clinical dynamics and guiding intervention policies arXiv 2026 -",
               "children": [],
@@ -5306,10 +5361,31 @@
                 "open_issues": 1,
                 "owner": "1999kevin",
                 "repo": "awesome_medical_world_models",
-                "stars": 77,
+                "stars": 78,
                 "topics": []
               },
               "first_seen": "2026-10-25T10:08:19.944Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ZWM",
+              "description": "Zero-shot World Models Are Developmentally Efficient Learners arXiv 2026 -",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Paper: \"Zero-shot World Models Are Developmentally Efficient Learners\"",
+                "homepage": null,
+                "id": 1210174252,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-25T00:11:59Z",
+                "open_issues": 2,
+                "owner": "awwkl",
+                "repo": "ZWM",
+                "stars": 45,
+                "topics": []
+              },
+              "first_seen": "2027-01-01T13:59:13.627Z"
             }
           ],
           "description": null,
@@ -5439,7 +5515,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T04:00:41.344Z",
+    "last_updated": "2027-01-01T13:59:13.627Z",
     "original_repository_info": {
       "archived": false,
       "description": "[TPAMI 2026] 3D and 4D World Modeling: A Survey",
@@ -5447,11 +5523,11 @@
       "id": 1005844732,
       "language": "HTML",
       "license": "Apache-2.0",
-      "last_commit": "2026-12-22T01:40:45Z",
-      "open_issues": 2,
+      "last_commit": "2026-12-31T11:52:48Z",
+      "open_issues": 0,
       "owner": "worldbench",
       "repo": "awesome-3d-4d-world-models",
-      "stars": 1039,
+      "stars": 1041,
       "topics": [
         "3d",
         "3d-generation",
@@ -5467,7 +5543,7 @@
         "world-models"
       ]
     },
-    "original_repository_sha": "89db4e1fc48c56c445db3fa32b5b7616c27f0382",
+    "original_repository_sha": "14c9cb1253f9c787a9aaf73fc3f352b9ac3fd499",
     "enhanced_repository": "enhansome/enhansome-3d-4d-world-models",
     "enhanced_repository_description": null,
     "title": ":sunglasses: Awesome 3D and 4D World Models with stars"
