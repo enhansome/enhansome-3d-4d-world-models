@@ -861,7 +861,7 @@
                 "id": 1392572462,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2027-01-01T03:57:22Z",
+                "last_commit": "2027-01-01T22:18:46Z",
                 "open_issues": 3,
                 "owner": "yousiki",
                 "repo": "pawa-pipeline",
@@ -891,7 +891,7 @@
                 "id": 1303361837,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-10-09T13:10:21Z",
+                "last_commit": "2027-01-01T16:47:53Z",
                 "open_issues": 1,
                 "owner": "Jai2500",
                 "repo": "depthworld",
@@ -1570,7 +1570,7 @@
                 "open_issues": 4,
                 "owner": "TencentARC",
                 "repo": "WorldCrafter",
-                "stars": 586,
+                "stars": 588,
                 "topics": [
                   "video-generation",
                   "world-models"
@@ -2050,12 +2050,12 @@
                   "children": [],
                   "repo_info": {
                     "archived": false,
-                    "description": "[ICLR2027] Gen4P: Video Generators are 4D Perceivers",
+                    "description": "[ICLR 2027] Gen4P: Video Generators are 4D Perceivers",
                     "homepage": "https://gen4p.github.io/",
                     "id": 1416653921,
                     "language": "Python",
                     "license": null,
-                    "last_commit": "2026-11-19T20:14:32Z",
+                    "last_commit": "2027-01-01T14:21:41Z",
                     "open_issues": 0,
                     "owner": "yitongx",
                     "repo": "Gen4P",
@@ -2101,7 +2101,7 @@
                     "open_issues": 722,
                     "owner": "graphdeco-inria",
                     "repo": "gaussian-splatting",
-                    "stars": 24862,
+                    "stars": 24867,
                     "topics": [
                       "computer-graphics",
                       "computer-vision",
@@ -3092,7 +3092,7 @@
                 "open_issues": 29,
                 "owner": "wzzheng",
                 "repo": "OccWorld",
-                "stars": 602,
+                "stars": 603,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -3310,8 +3310,8 @@
                 "homepage": null,
                 "id": 1001409205,
                 "language": "Python",
-                "license": "Apache-2.0",
-                "last_commit": "2026-07-01T08:38:00Z",
+                "license": null,
+                "last_commit": "2027-01-02T05:17:15Z",
                 "open_issues": 4,
                 "owner": "synsin0",
                 "repo": "COME",
@@ -3357,11 +3357,11 @@
                 "id": 1025363637,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-30T05:18:48Z",
+                "last_commit": "2027-01-02T02:07:03Z",
                 "open_issues": 5,
                 "owner": "Ma-Zhuang",
                 "repo": "OmniNWM",
-                "stars": 385,
+                "stars": 386,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -3781,7 +3781,7 @@
                 "open_issues": 1,
                 "owner": "PRBonn",
                 "repo": "LiDiff",
-                "stars": 298,
+                "stars": 299,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -4098,7 +4098,7 @@
                 "open_issues": 3,
                 "owner": "LMD0311",
                 "repo": "HERMES",
-                "stars": 265,
+                "stars": 266,
                 "topics": [
                   "autonomous-driving",
                   "worldmodel"
@@ -4332,7 +4332,7 @@
                 "open_issues": 3,
                 "owner": "LMD0311",
                 "repo": "HERMES",
-                "stars": 265,
+                "stars": 266,
                 "topics": [
                   "autonomous-driving",
                   "worldmodel"
@@ -4793,7 +4793,7 @@
                 "open_issues": 1,
                 "owner": "DexForce",
                 "repo": "UNITAS",
-                "stars": 124,
+                "stars": 125,
                 "topics": [
                   "robot-learning",
                   "robot-manipulation",
@@ -5091,7 +5091,7 @@
                 "open_issues": 19,
                 "owner": "Tencent-Hunyuan",
                 "repo": "Hunyuan-GameCraft-1.0",
-                "stars": 775,
+                "stars": 776,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:42:23.130Z"
@@ -5112,7 +5112,7 @@
                 "open_issues": 34,
                 "owner": "Tencent-Hunyuan",
                 "repo": "HunyuanWorld-1.0",
-                "stars": 3090,
+                "stars": 3091,
                 "topics": [
                   "3d",
                   "3d-generation",
@@ -5515,7 +5515,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T13:59:13.627Z",
+    "last_updated": "2027-01-02T12:39:58.563Z",
     "original_repository_info": {
       "archived": false,
       "description": "[TPAMI 2026] 3D and 4D World Modeling: A Survey",
@@ -5524,10 +5524,10 @@
       "language": "HTML",
       "license": "Apache-2.0",
       "last_commit": "2026-12-31T11:52:48Z",
-      "open_issues": 0,
+      "open_issues": 1,
       "owner": "worldbench",
       "repo": "awesome-3d-4d-world-models",
-      "stars": 1041,
+      "stars": 1042,
       "topics": [
         "3d",
         "3d-generation",
